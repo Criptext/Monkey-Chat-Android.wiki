@@ -70,7 +70,7 @@ protected void onResume() {
 }
 ```
 
-It is important also to update the last time synced, we suggest to do it inside the onMessageRecieved, onMessageBatchReady, onDeleteRecieved and onNotificationReceived method. For example:
+It is important also update the last time synced, we suggest do it inside of onMessageRecieved, onMessageBatchReady, onDeleteRecieved and onNotificationReceived method. For example:
 
 ```java
 @Override
