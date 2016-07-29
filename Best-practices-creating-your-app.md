@@ -1,19 +1,5 @@
 This Wiki is created to give developers all the best practices at the moment of create an app with MonkeySDK and MonkeyUIKit
 
-## Connecting with MonkeySDK
-
-When you connect to monkeySDK you have to be sure that it is actually connected. Because of connectivity problems monkeySDK could be disconnected. To validate these scenarios we suggest to put this lines inside the onResume method:
-
-```java
-@Override
-protected void onResume() {
-    super.onResume();
-    if(MonkeyKit.instance()!=null && MonkeyKit.instance().isInialized() && !MonkeyKit.instance().monkeyIsConnected()) {
-        MonkeyKit.instance().onResume();
-    }
-}
-```
-
 ## Action Bar
 
 It is important give the user feedback about the status connection. We suggest create a function that change the action bar title depending on your connection status:
