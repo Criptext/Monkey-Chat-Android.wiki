@@ -27,4 +27,4 @@ Then, in the sample app's `build.gradle` file replace the line that pulls the UI
 compile project(':monkeykitui')
 ```
 
-Now after **cleaning your project* you should be able to sync with gradle and run the project. If you modify any  UI Kit classes you have to go to the UI Kit directory to commit your changes.
+Now after **cleaning your project** you should be able to sync with gradle and run the project. If you modify any  UI Kit classes you have to go to the UI Kit directory to commit your changes.
