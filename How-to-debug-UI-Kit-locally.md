@@ -8,17 +8,16 @@ Open a terminal in the root directory of Monkey-Chat-Android and execute the fol
 
 ```
 ln -s <path/to/UIKit>/monkeykitui/ monkeykitui
-ln -s <path/to/UIKit>/circularAudioView/ circularAudioView
 ```
 
-These two commands create symbolic links to the monkeykitui and circularAudioView modules. 
+These two commands create symbolic links to the monkeykitui module. 
 
 ### Use the symbolic links in gradle
 
 For gradle to be able to find the modules in the symlink and compile them, first add them to your `settings.gradle` file. It should look like this:
 
 ```
-include ':app', ':monkeyKit', ':monkeykitui', ':circularAudioView'
+include ':app', ':monkeyKit', ':monkeykitui'
 ```
 
 Then, in the sample app's `build.gradle` file replace the line that pulls the UI Kit from jitpack with this one:
