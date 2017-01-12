@@ -27,3 +27,19 @@ compile project(':monkeykitui')
 ```
 
 Now after **cleaning your project** you should be able to sync with gradle and run the project. If you modify any  UI Kit classes you have to go to the UI Kit directory to commit your changes.
+
+### Revert back to Jitpack UI Kit
+
+Once you have merged your local changes in the UI Kit with the master branch of the github repo, you can stop using the symlink by editing removing it from the `settings.gradle` file.
+
+```
+include ':app', ':monkeyKit'
+```
+
+Then edit your app `build.gradle` to pull the UI Kit from jitpack instead of compiling the symlink.
+
+```
+compile 'com.github.Criptext:Monkey-UI-Android:<COMMIT-HASH>'
+```
+
+As you can see, with the help of a symlink you can toggle between using your local UI Kit or the one in Github simply by editing a single line in `settings.gradle` and `build.gradle`.
